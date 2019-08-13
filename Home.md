@@ -1,4 +1,4 @@
-**Taxi Game **
+**Taxi Game**
 
 **How to Play**🎶:
 
