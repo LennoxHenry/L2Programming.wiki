@@ -2,8 +2,9 @@
 
 **How to Play**
 
-The Game is simple, Cross the road and don't get hit.
-The Game will be like the classic game of Frogger, except you will only have to dodge cars.
+- The Game is simple, Cross the road and don't get hit.
+- The Game will be like the classic game of Frogger, except you will only have to dodge cars.
+- You are a little cat trying to cross the road
 
 **How to Win**
 
