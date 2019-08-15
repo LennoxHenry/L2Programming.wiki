@@ -1,14 +1,14 @@
-**Taxi Game**
+## Crossy Avenue
 
-**How to Play**🎶:
+**How to Play**
 
-Drive your passenger to the destination without crashing using the arrow keys to move dodging randomly generated cars and other obstacles, your score continues until you die/crash 3 times each time you drop off a passenger you gain one life max of 5.
+The Game is simple, Cross the road and don't get hit.
+The Game will be like the classic game of Frogger, except you will only have to dodge cars.
 
-**How to Win**😎:
+**How to Win**
 
-Drive your passenger to the destination without crashing with the distance varying depending on the difficulty and accumulate the highest score
+The are only losers in this game and the only thing you have to show for it is your score of which will be displayed at the end of the game, your score will be calculated for each lane of the road you pass.
 
-**How to Lose**😢:
+**How to Lose**
 
-By crashing 3 times before getting to the destination.
-Everyone are winners.
+You lose by losing all three lives, you do not gain any lives at all. Each time you get hit you will lose a life.
