@@ -1,4 +1,4 @@
-Basic Movements
+**Basic Controls:**
 
 Left Arrow Key - Move Left
 
