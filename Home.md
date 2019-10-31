@@ -17,19 +17,16 @@
 **How to Win**
 
 - Metaphorically You Don't, you only compile a score that shows on a leader board that doesn't matter
-- The Highest Score possible is the only way to win
+- The Highest Score possible is the only way to win.
 
 **Other Details**
 
 - Difficulties:
 
- = Easy (Easy/1/E) Obstacles move slow and not as much of them, 5 Lives.
+ = Easy (easy) Normal Speed and Normal Amount of Cars
 
- = Medium (Medium/2/M) Obstacles move fast and has a few more of them, 4 Lives.
+ = Hard (hard) Increased Speed and Less Lives
 
- = Hard (Hard/3/H) Obstacles move really fast and has quite a few of them, 3 Lives.
-
- = Hardcore (Hardcore/4/HC) Obstacles move extremely fast and there is A LOT of obstacles. 1 Life.
 
 - Obstacles:
 
