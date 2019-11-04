@@ -23,14 +23,20 @@
 
 - Difficulties:
 
- = Easy (easy) Normal Speed and Normal Amount of Cars
+ = Easy (easy) 6 Cars
 
- = Hard (hard) Increased Speed and Less Lives
+ = Hard (hard) 12 Cars
 
 
 - Obstacles:
 
  = Cars () Cars will be the main and only obstacle that appear on the roads
+
+- Bugs:
+
+ = Cars will most of the times overlap each other due to the random speeds that the cars prohibit the cars can catch up to each other.
+
+- 
 
 
 
